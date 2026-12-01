@@ -1,5 +1,5 @@
 const std = @import("std");
 
 pub fn main() void {
-  std.debug.print("Day 04\n", .{});
+    std.debug.print("Day 04\n", .{});
 }
